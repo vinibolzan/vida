@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Eu te amo ❤️</title>
+
+<style>
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(to bottom, #ff9a9e, #fad0c4);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    overflow: hidden;
+}
+
+h1 {
+    margin-top: 40px;
+    font-size: 40px;
+    color: white;
+}
+
+.texto {
+    width: 70%;
+    margin: 20px auto;
+    font-size: 20px;
+    color: white;
+}
+
+.coracao {
+    font-size: 80px;
+    cursor: pointer;
+}
+
+.chuva {
+    position: fixed;
+    top: -50px;
+    font-size: 20px;
+    color: white;
+    animation: cair linear forwards;
+}
+
+@keyframes cair {
+    to {
+        transform: translateY(110vh);
+        opacity: 0;
+    }
+}
+
+/* BOTÃO SECRETO */
+.botao-secreto {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    opacity: 0.6;
+}
+
+.botao-secreto:hover {
+    opacity: 1;
+}
+</style>
+</head>
+
+<body>
+
+<h1>💖 Eu te amo muito, meu amor 💖</h1>
+
+<div class="texto">
+   Amor, hoje fez 6 messes que a gente tá junto e eu sou muito grato por tudo oq você fez e ainda faz por mim, eu te amo muito, de verdade, eu grito que você é o amor da minha vida inteira, você é perfeita, você me faz sentir muitas coisas que eu nunca senti, eu garanto que eu sou a pessoa mais feliz do que tudo que possa existir, você não tem noção do quanto eu sou sortudo por ter você, eu te amo muito muito muito muito muito muito muito muito muito muito muito muito muito muito muito muito muito muito muito muito mesmo meu amor, eu sempre vou te amar, pra todo sempre, você é tudo pra mim, vamos casar e ter um futuro perfeito, minha pitchuquinha.
+ Eu vou ser a pessoa que sempre vai te apoiar em tudo, qualquer coisa mesmo, eu to a 6 messes te estressando kkakkaak, mas eu te amo muito, as vezes eu fico mal, mas sempre é por alguma bobeira, eu quero ver vc conquistando tudo oq sempre quis, eu quero que você ganhe o mundo e eu farei de tudo pra que vc consiga isso amor e eu só de te ter já ganhei meu mundo, quando a gente casar eu vou comprir minha meta de vida que é casar com você o amor da minha vida, eu te amo demais minha namorada linda maravilhosa bonita bondosa cheirosa carinhosa maravilhosa magnífica elegante encantadora espetacular esperta extremamente inteligente deusa grega divina esplêndida muito muito muito muito muito muito gostosa muito muito muito muito muito muito muito perfeita, não existe nada que possa ser mais perfeita que vc meu amor.
+ Vida eu to até agora te estressando akkakaka, vamos fazer com que nossos planos se tornem realidade, vou te dar tudo do bom e do melhor, vou fazer oq eu puder amor, eu te amo muito muito mesmo minha princesa 🤍🤍🤍🤍🤍🤍❤️‍🩹❤️‍🩹❤️‍🩹🩷🩷💜💜💖🩶💜💙💖💖💜🩶🩷🩷🤍🤍🩶💜💖💙💙🩶🩶💖💜🩶🩶🩷🤍🩷🤍🩷🤍🩶💖💖💜🤍💙🤍💙🤍💜🤍💖🤍🩶🩶🤍🩷🤍🤍🩶🤍💜💖🤍💜💙💙🤍🩶🤍🩶💖💖🤍🤍🤍
+ Meu esforço pra comprar nossas alianças, não se compara com oq eu realmente faria por você meu amor, eu quero que vc seja feliz comigo, eu quero que seja você amor, só você🤍
+EU TE AMO MUITO 🤍
+você é o six do meu seven, você é o bora do meu bill, você é ronaldo do meu siiuuuuu kkakakakakak.
+Eu te amo muito mesmo meu amor🤍
+</div>
+
+<div class="coracao" onclick="chuvaAmor()">❤️</div>
+
+<!-- BOTÃO PARA O SEGUNDO SITE -->
+<a href="surpresa.html" class="botao-secreto">clique aqui 💌</a>
+
+<script>
+function chuvaAmor() {
+    for (let i = 0; i < 30; i++) {
+        let span = document.createElement("span");
+        span.innerText = "eu te amoooo";
+        span.classList.add("chuva");
+
+        span.style.left = Math.random() * 100 + "vw";
+        span.style.animationDuration = (Math.random() * 3 + 2) + "s";
+
+        document.body.appendChild(span);
+
+        setTimeout(() => span.remove(), 5000);
+    }
+}
+</script>
+
+</body>
+</html>

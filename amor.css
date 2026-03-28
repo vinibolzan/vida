@@ -1,0 +1,13 @@
+.botao-secreto {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    color: white;
+    font-size: 14px;
+    text-decoration: none;
+    opacity: 0.6;
+}
+
+.botao-secreto:hover {
+    opacity: 1;
+}
